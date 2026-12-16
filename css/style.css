@@ -477,9 +477,7 @@ section[id] { scroll-margin-top: 80px; }
   z-index: 2;
 }
 
-/* Специфичность повышена до .about-content .about-lead,
-   чтобы перебить .about-content p (0,1,1) */
-.about-content .about-lead {
+.about-lead {
   font-size: 1.12rem;
   color: var(--accent);
   font-style: normal;
